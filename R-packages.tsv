@@ -1,0 +1,16 @@
+package	version
+data.table	1.17.8
+survival	3.7.0
+edgeR	4.2.0
+GSVA	1.52.3
+BiocParallel	1.38.0
+matrixStats	1.5.0
+cmprsk	2.2.12
+lme4	1.1.35.3
+decoupleR	2.9.7
+org.Hs.eg.db	3.19.1
+AnnotationDbi	1.66.0
+R.utils	2.12.3
+DESeq2	1.44.0
+UCell	2.8.0
+Matrix	1.6.5

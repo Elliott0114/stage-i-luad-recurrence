@@ -1,0 +1,14 @@
+# Allow only source files and dependency information.
+*
+!.gitignore
+!README.md
+!R-packages.tsv
+!requirements.txt
+!reproduce.sh
+!analysis/
+!analysis/*.R
+!analysis/*.py
+!lib/
+!lib/*.R
+!figures/
+!figures/*.py
